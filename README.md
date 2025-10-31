@@ -22,7 +22,7 @@ Exploring React Native
 I'am open to collaborating on impactful open-source projects, startups, and innovative ideas in **web development** **Mobile development** and **Artificial Intelligence / Machine Learning applications**.  
 
 ## 📫 How to Reach Me  
-- **Portfolio:** [My Portfolio](https://react-portfolio-website-ecru.vercel.app/)  
+- **Portfolio:** [My Portfolio](https://potfolio-website-xi.vercel.app/)  
 - **Email:** [jimohsegunj@gmail.com](mailto:jimohsegunj@gmail.com)  
 - **LinkedIn:** [Jimoh Segun Jeremiah](https://www.linkedin.com/in/jimoh-segun-jeremiah-919b05125/)  
 - **X (Twitter):** [@Jimohsegunj](https://x.com/Jimohsegunj)  
