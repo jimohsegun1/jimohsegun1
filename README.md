@@ -1,75 +1,78 @@
-# 👋 Hi there, I'm Jimoh Segun Jeremiah
+👋 **Hi there I'm**,  
+   # Jimoh Segun Jeremiah  
 
-**Full-Stack MERN & Next.js Developer** · **React Native Mobile Developer** · **Python Scraping & ML Enthusiast**
+I'm a passionate **MERN-Stack Web and React Native Mobile Developer** and also a **AI/Machine Learning Enthusiast** with **Python Web Scraping** skills dedicated to creating innovative solutions through technology. With expertise in **MERN stack development** and experience in building scalable and user-friendly web applications, I aim to solve real-world problems with code.  
 
-I build scalable web applications, cross-platform mobile apps with **React Native (Expo Router)**, automated data/scraping pipelines, and applied machine learning solutions. I enjoy turning complex workflows into clean, reliable software that solves real-world problems.
+Exploring React Native
 
----
+## 🛠️ Skills & Technologies  
+- **Frontend:** React.js, React - Native, Next.js, Javascript, Typescript, Python, Tailwind CSS  
+- **Backend:** Node.js, Express.js, REST APIs, Python.
+- **Python Web Scraping:** Python, Selenium, BeautifulSoup  
+- **Database:** MongoDB, PostgressSQL, SQL, MySQL  
+- **Tools:** Git, Docker, Postman  
+- **Machine Learning:** Data Preprocessing, Model Training, Python (Pandas, Scikit-learn)  
 
-## 🛠️ Core Stack & Capabilities
+## 🌟 Projects Highlights  
+- **Medicare Web App:** A doctors’ appointments web app integrated with **Stripe payment gateway**.  
+- **E-commerce Application:** Built an end-to-end online store with dynamic cart functionality and admin management.
+- **More**..
 
-* **Frontend & Mobile:** React, Next.js, TypeScript, JavaScript, React Native (Expo Router), Tailwind CSS, Redux Toolkit, Zustand
-* **Backend & APIs:** Node.js, Express.js, REST APIs, Python
-* **Databases:** PostgreSQL, MongoDB, MySQL
-* **Data & Web Scraping:** Python, Selenium, BeautifulSoup, ETL & automated data collection
-* **AI & Machine Learning:** Data preprocessing, model training, Pandas, Scikit-learn, LLM/agent workflows
-* **Dev Tools:** Git, Docker, Postman
+## 🤝 Let’s Collaborate!  
+I'am open to collaborating on impactful open-source projects, startups, and innovative ideas in **web development** **Mobile development** and **Artificial Intelligence / Machine Learning applications**.  
 
----
+## 📫 How to Reach Me  
+- **Portfolio:** [My Portfolio](https://potfolio-website-xi.vercel.app/)  
+- **Email:** [jimohsegunj@gmail.com](mailto:jimohsegunj@gmail.com)  
+- **LinkedIn:** [Jimoh Segun Jeremiah](https://www.linkedin.com/in/jimoh-segun-jeremiah-919b05125/)  
+- **X (Twitter):** [@Jimohsegunj](https://x.com/Jimohsegunj)  
+- **Instagram:** [@jimohsegunj](https://www.instagram.com/jimohsegunj/)
 
-## 🌟 Project Highlights
-
-* **MediCare Web App** — A doctor appointment booking platform featuring **Stripe payment integration**, scheduling, and role-based workflows.
-* **Full-Stack E-Commerce Platform** — End-to-end online storefront with dynamic cart management, checkout flow, and admin controls.
-* **Automated Web Scraping & Data Pipelines** — Python scrapers and data pipelines engineered to extract, structure, and store dynamic web data reliably.
-
-*(Check out my pinned repositories below for code, demos, and ongoing builds.)*
-
----
-
-## 🤝 Let's Collaborate
-
-I'm open to collaborating on impactful products, open-source tools, startups, and freelance or full-time engineering roles across **full-stack web**, **React Native mobile**, **data/scraping**, and **AI/ML applications**.
-
----
-
-## 📫 How to Reach Me
-
-* **Portfolio:** [react-portfolio-website-ecru.vercel.app](https://react-portfolio-website-ecru.vercel.app/)
-* **Email:** [jimohsegunj@gmail.com](mailto:jimohsegunj@gmail.com)
-* **LinkedIn:** [Jimoh Segun Jeremiah](https://www.linkedin.com/in/jimoh-segun-jeremiah-919b05125/)
-* **X (Twitter):** [@Jimohsegunj](https://x.com/Jimohsegunj)
-* **Instagram:** [@jimohsegunj](https://www.instagram.com/jimohsegunj/)
-
-<p align="left">
-  <a href="https://react-portfolio-website-ecru.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-DC143C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/jimoh-segun-jeremiah-919b05125/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/Jimohsegunj" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://www.instagram.com/jimohsegunj/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+<p align="center">
+ <a href="https://react-portfolio-website-ecru.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="portfolio" />
+ </a>
+ <a href="https://www.linkedin.com/in/jimoh-segun-jeremiah-919b05125/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin_link"/>
+ </a>
+ <a href="https://x.com/Jimohsegunj" target="_blank">
+  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
+ </a>
+ <a href="https://www.instagram.com/jimohsegunj/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="alsiam" />
+ </a> 
 </p>
+<br />
+<br/>
 
----
+## Technologies
 
-## 💻 Technologies
+![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
+![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
+![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SASS Badge](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Ant-Design](https://img.shields.io/badge/AntDesign-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-092749?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=000000)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Strapi](https://img.shields.io/badge/strapi-2E7EEA?style=for-the-badge&logo=strapi&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![React Query](https://img.shields.io/badge/-React_Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
+![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007ACC)
-![React](https://img.shields.io/badge/React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&labelColor=black&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&labelColor=white&logo=nextdotjs&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&labelColor=black&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&labelColor=black&logo=mongodb&logoColor=4EA94B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&labelColor=black&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=black&logo=python&logoColor=3776AB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&labelColor=black&logo=tailwindcss&logoColor=06B6D4)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&labelColor=black&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&labelColor=black&logo=docker&logoColor=white)
+<br/>
+<br/>
+<hr/>
+
+
+
+
+
